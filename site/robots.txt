@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kpickguide.github.io/sitemap.xml
