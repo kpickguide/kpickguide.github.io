@@ -259,12 +259,13 @@ td.num { white-space: nowrap; }
 .section-signup .ml-form-embedContent p,
 .section-signup .ml-form-successContent p { font-size: 15px !important; line-height: 1.62 !important; color: #3d4543 !important; }
 .section-signup .form-control { font-family: inherit !important; font-size: 15px !important; }
-/* MailerLite writes the button colour below its own #mlb2-… id with !important,
-   so this one rule has to carry one more class to out-specify it. If the form is
-   rebuilt and these class names change, the button just returns to the colour
-   set in the MailerLite form editor. */
-#kpick-signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button,
-#kpick-signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover {
+/* MailerLite sets the button colour under its own #mlb2-… id with !important at the
+   same specificity as a plain chain, and its <style> comes after this sheet, so the
+   selector here carries one more class and one attribute to win on specificity.
+   If the form is rebuilt and its markup changes, the button simply falls back to the
+   colour set in the MailerLite form editor. */
+#kpick-signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary[type="submit"],
+#kpick-signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary[type="submit"]:hover {
   background-color: var(--accent) !important;
   border-radius: 8px !important;
   font-family: inherit !important;
