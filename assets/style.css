@@ -299,3 +299,23 @@ td.num { white-space: nowrap; }
   .ec-compare .ec-book { padding: 5px 7px; font-size: 11px; white-space: normal; line-height: 1.2; }
   .ec-note { font-size: 11.5px; }
 }
+
+/* ---- free one-page checklist CTA (2026-12-22) ---- */
+.checklist-card { margin: 28px 0; padding: 18px 18px 16px; border: 1px solid #e2d9c8; border-left: 4px solid #a63d2d; border-radius: 4px; background: #fbf9f5; }
+.cl-kicker { margin: 0 0 4px; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: #a63d2d; font-weight: 700; }
+.cl-title { margin: 0 0 6px; font: 600 19px/1.3 Georgia, "Times New Roman", serif; color: #1c1b19; }
+.cl-text { margin: 0 0 12px; font-size: 14.5px; line-height: 1.55; color: #3d3934; }
+.cl-actions { margin: 0; }
+.cl-actions .cta-btn { background: #a63d2d; box-shadow: none; }
+.cl-actions .cta-btn:hover, .cl-actions .cta-btn:focus-visible { background: #8c3325; }
+
+/* ---- LAUNCH10 closing banner (2026-12-22) ---- */
+.launch-banner { margin: 14px 0 0; padding: 9px 14px; border: 1px solid #e6dcc9; border-left: 3px solid #a63d2d; border-radius: 4px; background: #fbf9f5; font-size: 13.5px; line-height: 1.5; color: #3d3934; }
+.launch-banner strong { color: #a63d2d; letter-spacing: .02em; }
+.launch-banner a { color: #1c1b19; font-weight: 600; }
+.launch-days { color: #a63d2d; font-weight: 700; white-space: nowrap; }
+@media (max-width: 560px) {
+  .checklist-card { padding: 16px 14px 14px; }
+  .cl-actions .cta-btn { display: block; width: 100%; text-align: center; }
+  .launch-banner { padding: 8px 12px; font-size: 12.5px; }
+}
