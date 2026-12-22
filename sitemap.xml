@@ -396,4 +396,46 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://kpickguide.github.io/en/seoul-where-to-stay-myeongdong-hongdae-gangnam-seongsu-2027.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/jp/seoul-hotel-4-areas-compare-2027-jp.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/tw/seoul-hotel-4-areas-compare-2027-tw.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/es/seoul-donde-alojarse-myeongdong-hongdae-gangnam-seongsu-2027-es.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/fr/seoul-ou-dormir-myeongdong-hongdae-gangnam-seongsu-2027-fr.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/id/seoul-menginap-myeongdong-hongdae-gangnam-seongsu-2027-id.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kpickguide.github.io/th/seoul-where-to-stay-4-areas-2027-th.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
